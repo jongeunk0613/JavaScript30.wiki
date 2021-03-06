@@ -1,0 +1,6 @@
+- Unicode charcodes vs javascript charcodes
+- keydown vs keypress
+- document vs window
+- transition end event
+- querySelector vs querySelectorAll
+- this
