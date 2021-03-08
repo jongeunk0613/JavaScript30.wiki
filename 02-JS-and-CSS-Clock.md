@@ -1,0 +1,5 @@
+- transform-origin
+- Date()
+- style.transform = rotate
+- transition all 0.5s
+- transition-timing-function: cubic-bezier
