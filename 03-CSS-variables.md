@@ -1,0 +1,7 @@
+- css variables
+- input type: range, color
+- filter: blur()
+- document.documentElement
+- style.setProperty()
+- NodeList vs Array
+- this -> function () {} vs () => {}
