@@ -1,0 +1,4 @@
+- filter()
+- sort() 
+- map()
+- reduce()
