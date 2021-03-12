@@ -1,0 +1,4 @@
+- transition
+- transitionend
+    - e.propertyName
+    - safari => flex, others => flex-grow
