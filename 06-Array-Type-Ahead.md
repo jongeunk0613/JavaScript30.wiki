@@ -1,0 +1,7 @@
+- fetch
+- promise, then
+- ... => spread method
+- regex => gi
+- event type => change, 
+- toLocaleString
+- replace => $&
